@@ -1,0 +1,5 @@
+Configuración de software
+
+Sistema operativo: Windows 11
+Navegador: Google Chrome
+Antivirus: Windows Defender
