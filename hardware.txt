@@ -3,3 +3,4 @@ Configuración de hardware
 Procesador: Intel Core i5
 Memoria RAM: 16 GB
 Disco duro: 512 GB SSD
+Tarjeta gráfica: NVIDIA
